@@ -1,59 +1,45 @@
 <!doctype html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ZioHub</title>
-<style>
-:root{--bg:#fff5f7;--card:#fff;--text:#20202a;--muted:#64606c;--accent:#7b3ff2;--shadow:0 10px 28px rgba(30,20,50,.10)}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,#fff7f9,#fff);color:var(--text);padding:28px 18px 40px}.top{display:flex;gap:14px;align-items:center;margin:6px 0 22px}.logo{width:58px;height:58px;border-radius:18px;background:linear-gradient(135deg,#ff8a00,#773cff,#22b8cf);display:grid;place-items:center;color:white;font-size:30px;font-weight:800;box-shadow:var(--shadow)}h1{font-size:40px;line-height:1;margin:0}.sub{color:var(--muted);font-size:15px;margin-top:5px}.search{display:flex;gap:10px;margin:18px 0 26px}.search input{flex:1;border:0;background:var(--card);border-radius:22px;padding:17px 18px;font-size:20px;box-shadow:var(--shadow);min-width:0}.search button{border:0;background:var(--accent);color:#fff;border-radius:22px;padding:0 23px;font-size:18px;font-weight:700;box-shadow:var(--shadow)}.section{margin:25px 0 10px}.section h2{font-size:25px;margin:0 0 14px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px 14px}.tile{text-decoration:none;color:var(--text);text-align:center;font-weight:750;font-size:15px}.icon{height:72px;border-radius:22px;background:var(--card);display:grid;place-items:center;font-size:34px;box-shadow:var(--shadow);margin-bottom:8px;overflow:hidden}.icon img{width:42px;height:42px;object-fit:contain}.small{font-size:13px}.foot{margin:30px 0 0;color:var(--muted);text-align:center;font-size:13px}@media (min-width:650px){body{max-width:720px;margin:auto}.grid{grid-template-columns:repeat(5,1fr)}}@media (prefers-color-scheme:dark){:root{--bg:#111018;--card:#211f2a;--text:#f4f1fb;--muted:#bcb4ca;--shadow:0 10px 28px rgba(0,0,0,.28)}body{background:linear-gradient(180deg,#15121d,#0f0e14)}}
-</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#7c3aed" />
+  <title>ZioHub</title>
+  <style>
+    :root{--bg:#fff6f8;--card:#ffffffcc;--text:#201a27;--muted:#6e6478;--accent:#7c3aed;--accent2:#f97316;--shadow:0 14px 36px rgba(56,31,80,.12);--line:rgba(90,64,110,.12)}
+    @media (prefers-color-scheme: dark){:root{--bg:#121018;--card:#1d1926cc;--text:#f5efff;--muted:#b9adc8;--shadow:0 14px 36px rgba(0,0,0,.35);--line:rgba(255,255,255,.10)}}
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(circle at top right,rgba(124,58,237,.18),transparent 35%),radial-gradient(circle at bottom left,rgba(249,115,22,.12),transparent 35%),var(--bg);color:var(--text)}
+    .wrap{max-width:780px;margin:0 auto;padding:26px 18px 44px}.hero{display:flex;gap:16px;align-items:center;margin:8px 0 20px}.logo{width:64px;height:64px;border-radius:19px;background:linear-gradient(135deg,#ff7a18,#7c3aed 65%,#06b6d4);display:grid;place-items:center;color:white;font-weight:900;font-size:34px;box-shadow:var(--shadow)} h1{font-size:42px;line-height:1;margin:0}.sub{color:var(--muted);font-size:15px;margin-top:5px}.search{display:flex;gap:10px;margin:22px 0 18px}.search input{flex:1;border:0;border-radius:24px;background:var(--card);box-shadow:var(--shadow);padding:17px 18px;font-size:18px;color:var(--text);outline:1px solid var(--line)}.search button{border:0;border-radius:24px;padding:0 22px;background:linear-gradient(135deg,var(--accent),#9f4fff);color:white;font-size:18px;font-weight:800;box-shadow:var(--shadow)}.top{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0 22px}.widget{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:15px 16px;box-shadow:var(--shadow);backdrop-filter:blur(12px)}.wlabel{font-size:13px;color:var(--muted);font-weight:700}.wbig{font-size:22px;font-weight:850;margin-top:3px}.section{margin:25px 0 10px} h2{font-size:23px;margin:0 0 13px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px 14px}.tile{text-decoration:none;color:var(--text);text-align:center;font-weight:760;font-size:14px}.icon{height:74px;border-radius:24px;background:var(--card);display:grid;place-items:center;margin-bottom:8px;box-shadow:var(--shadow);border:1px solid var(--line);font-size:32px;overflow:hidden}.icon img{width:38px;height:38px;object-fit:contain}.letter{font-size:31px;font-weight:900}.small{font-size:12px;color:var(--muted);text-align:center;margin-top:26px}.fav .grid{grid-template-columns:repeat(5,1fr)}.fav .icon{height:62px;border-radius:21px}.fav .tile{font-size:12px}@media(max-width:430px){.wrap{padding:22px 14px 38px}h1{font-size:38px}.grid{gap:16px 10px}.icon{height:68px;border-radius:22px}.top{grid-template-columns:1fr}.fav .grid{grid-template-columns:repeat(4,1fr)}}
+  </style>
 </head>
 <body>
-<header class="top"><div class="logo">Z</div><div><h1>ZioHub</h1><div class="sub">Il tuo centro rapido personale</div></div></header>
-<form class="search" action="https://www.google.com/search" method="get"><input name="q" placeholder="Cerca con Google o scrivi cosa vuoi trovare" autocomplete="on"><button>Cerca</button></form>
-<section class="section"><h2>Posta</h2><div class="grid">
-<a class="tile" href="https://app.tuta.com"><div class="icon">🟣</div>Tuta</a>
-<a class="tile" href="https://mail.google.com"><div class="icon">✉️</div>Gmail</a>
-<a class="tile" href="https://webmail.pec.it"><div class="icon">📬</div>PEC</a>
-<a class="tile" href="https://mail.google.com/calendar"><div class="icon">📅</div>Calendar</a>
-<a class="tile" href="https://www.spidmail.it"><div class="icon">✳️</div>SpidMail</a>
-</div></section>
-<section class="section"><h2>AI</h2><div class="grid">
-<a class="tile" href="https://chatgpt.com"><div class="icon">🤖</div>ChatGPT</a>
-<a class="tile" href="https://chat.deepseek.com"><div class="icon">🐳</div>DeepSeek</a>
-<a class="tile" href="https://chat.qwen.ai"><div class="icon">✴️</div>Qwen Chat</a>
-</div></section>
-<section class="section"><h2>Social e video</h2><div class="grid">
-<a class="tile" href="https://www.facebook.com"><div class="icon">f</div>Facebook</a>
-<a class="tile" href="https://www.instagram.com"><div class="icon">📷</div>Instagram</a>
-<a class="tile" href="https://www.youtube.com"><div class="icon">▶️</div>YouTube</a>
-<a class="tile" href="https://www.8minuti.com"><div class="icon">🧘</div>8 minuti</a>
-<a class="tile" href="https://linktr.ee"><div class="icon">🔗</div>Linktree</a>
-<a class="tile" href="https://meditazionealparco.it"><div class="icon">🌳</div><span class="small">Meditazione al Parco</span></a>
-</div></section>
-<section class="section"><h2>Meteo</h2><div class="grid">
-<a class="tile" href="https://www.meteoam.it"><div class="icon">M</div>MeteoAM</a>
-<a class="tile" href="https://www.meteored.it"><div class="icon">🌦️</div>Meteored</a>
-<a class="tile" href="https://www.meteogiuliacci.it"><div class="icon">☁️</div>Giuliacci</a>
-<a class="tile" href="https://www.meteoradar.it"><div class="icon">🌐</div>MeteoRadar</a>
-</div></section>
-<section class="section"><h2>Acquisti e annunci</h2><div class="grid">
-<a class="tile" href="https://www.amazon.it"><div class="icon">A</div>Amazon</a>
-<a class="tile" href="https://www.ebay.it"><div class="icon">🛍️</div>eBay</a>
-<a class="tile" href="https://www.subito.it"><div class="icon">🔍</div>Subito</a>
-<a class="tile" href="https://www.airbnb.it"><div class="icon">🏠</div>Airbnb</a>
-<a class="tile" href="https://www.idealista.it"><div class="icon">🏢</div>Idealista</a>
-<a class="tile" href="https://www.booking.com"><div class="icon">B.</div>Booking</a>
-</div></section>
-<section class="section"><h2>Servizi e info</h2><div class="grid">
-<a class="tile" href="https://www.usi.it"><div class="icon">U</div>USI</a>
-<a class="tile" href="https://www.sinonimi-contrari.it"><div class="icon">S</div>Sinonimi</a>
-<a class="tile" href="https://www.xda-developers.com"><div class="icon">X</div>XDA</a>
-<a class="tile" href="https://www.ilfattoquotidiano.it"><div class="icon">📰</div><span class="small">Fatto Quotidiano</span></a>
-<a class="tile" href="https://www.google.com/maps"><div class="icon">📍</div>Maps</a>
-<a class="tile" href="https://www.agenziaentrate.gov.it"><div class="icon">🏛️</div>Entrate</a>
-<a class="tile" href="https://www.inps.it"><div class="icon">🏦</div>INPS</a>
-</div></section>
-<div class="foot">ZioHub v1.0</div>
-</body></html>
+  <main class="wrap">
+    <div class="hero"><div class="logo">Z</div><div><h1>ZioHub</h1><div class="sub">Il tuo centro di controllo personale</div></div></div>
+    <form class="search" action="https://www.google.com/search" method="get"><input name="q" autocomplete="off" placeholder="Cerca con Google o scrivi qualcosa"><button>Cerca</button></form>
+    <div class="top"><div class="widget"><div class="wlabel">Oggi</div><div class="wbig" id="date">—</div></div><div class="widget"><div class="wlabel">Roma</div><div class="wbig">Meteo rapido</div></div></div>
+    <section class="fav section"><h2>Preferiti</h2><div class="grid">
+      <a class="tile" href="https://mail.google.com"><div class="icon">✉️</div>Gmail</a><a class="tile" href="https://app.tuta.com"><div class="icon">🟣</div>Tuta</a><a class="tile" href="https://chatgpt.com"><div class="icon letter">◎</div>ChatGPT</a><a class="tile" href="https://www.youtube.com"><div class="icon">▶️</div>YouTube</a><a class="tile" href="https://www.google.com/maps"><div class="icon">📍</div>Maps</a>
+    </div></section>
+    <section class="section"><h2>Posta</h2><div class="grid">
+      <a class="tile" href="https://app.tuta.com"><div class="icon">🟣</div>Tuta</a><a class="tile" href="https://mail.google.com"><div class="icon">✉️</div>Gmail</a><a class="tile" href="https://webmail.pec.it"><div class="icon">📬</div>PEC</a><a class="tile" href="https://www.spidmail.it"><div class="icon">✳️</div>SpidMail</a>
+    </div></section>
+    <section class="section"><h2>AI</h2><div class="grid">
+      <a class="tile" href="https://chatgpt.com"><div class="icon letter">◎</div>ChatGPT</a><a class="tile" href="https://chat.deepseek.com"><div class="icon">🐳</div>DeepSeek</a><a class="tile" href="https://chat.qwen.ai"><div class="icon">✦</div>Qwen</a><a class="tile" href="https://www.perplexity.ai"><div class="icon">🔎</div>Perplexity</a>
+    </div></section>
+    <section class="section"><h2>Meteo</h2><div class="grid">
+      <a class="tile" href="https://www.meteoam.it"><div class="icon">🇮🇹</div>MeteoAM</a><a class="tile" href="https://www.meteored.it/meteo_Roma-Europa-Italia-Roma-LIRA-1-58927.html"><div class="icon">🌤️</div>Meteored</a><a class="tile" href="https://www.meteogiornale.it"><div class="icon">☁️</div>Giuliacci</a><a class="tile" href="https://www.meteoradar.it"><div class="icon">🌧️</div>MeteoRadar</a>
+    </div></section>
+    <section class="section"><h2>Acquisti e annunci</h2><div class="grid">
+      <a class="tile" href="https://www.amazon.it"><div class="icon">🛒</div>Amazon</a><a class="tile" href="https://www.ebay.it"><div class="icon">🛍️</div>eBay</a><a class="tile" href="https://www.subito.it"><div class="icon">🔍</div>Subito</a><a class="tile" href="https://www.airbnb.it/hosting"><div class="icon">🏠</div>Airbnb</a><a class="tile" href="https://www.idealista.it"><div class="icon">🏢</div>Idealista</a><a class="tile" href="https://www.booking.com"><div class="icon">🅱️</div>Booking</a>
+    </div></section>
+    <section class="section"><h2>Social e video</h2><div class="grid">
+      <a class="tile" href="https://www.facebook.com"><div class="icon letter">f</div>Facebook</a><a class="tile" href="https://www.instagram.com"><div class="icon">📷</div>Instagram</a><a class="tile" href="https://www.youtube.com"><div class="icon">▶️</div>YouTube</a><a class="tile" href="https://linktr.ee"><div class="icon">✳️</div>Linktree</a>
+    </div></section>
+    <section class="section"><h2>Notizie, servizi e meditazione</h2><div class="grid">
+      <a class="tile" href="https://www.ilfattoquotidiano.it"><div class="icon">📰</div>Fatto</a><a class="tile" href="https://www.8minuti.it"><div class="icon">🧘</div>8 minuti</a><a class="tile" href="https://www.usi.it"><div class="icon letter">U</div>USI</a><a class="tile" href="https://www.sinonimi-contrari.it"><div class="icon letter">S</div>Sinonimi</a><a class="tile" href="https://www.xda-developers.com"><div class="icon letter">X</div>XDA</a><a class="tile" href="https://www.google.com/search?q=meditazione+al+parco+roma"><div class="icon">🌳</div>Med. Parco</a>
+    </div></section>
+    <p class="small">ZioHub v2 · aggiornata per Firefox Android</p>
+  </main>
+  <script>const d=new Date();document.getElementById('date').textContent=d.toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'});</script>
+</body>
+</html>
